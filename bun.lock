@@ -8,13 +8,13 @@
         "@anthropic-ai/sdk": "~0.39.0",
         "@google/generative-ai": "~0.21.0",
         "@hono/zod-validator": "~0.7.6",
-        "@sudobility/auth_service": "^1.1.36",
-        "@sudobility/entity_service": "^1.0.56",
-        "@sudobility/ratelimit_service": "^1.0.54",
+        "@sudobility/auth_service": "^1.1.37",
+        "@sudobility/entity_service": "^1.0.57",
+        "@sudobility/ratelimit_service": "^1.0.55",
         "@sudobility/shaperouter_types": "^0.0.32",
         "@sudobility/shapeshyft_engine": "^1.0.24",
-        "@sudobility/shapeshyft_service": "^1.0.32",
-        "@sudobility/subscription_service": "^1.0.38",
+        "@sudobility/shapeshyft_service": "^1.0.33",
+        "@sudobility/subscription_service": "^1.0.39",
         "@sudobility/types": "^1.11.3",
         "drizzle-orm": "~0.45.4",
         "firebase-admin": "~13.10.0",
@@ -293,19 +293,19 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/auth_service": ["@sudobility/auth_service@1.1.36", "https://npm.pkg.github.com/download/@sudobility/auth_service/1.1.36/52533bba20665ad48a45216e8663a930fdf546db", { "peerDependencies": { "@sudobility/types": "^1.11.2", "firebase-admin": "^13.0.0" } }, "sha512-Aq/5D4vQ5xf9iO0Od5SjlWWQcv7zjDNBFNATR7Gh5TxBRFRTg0DSowzNvyohMPFYZ9Ny9ngsaf6aTqz59uWewQ=="],
+    "@sudobility/auth_service": ["@sudobility/auth_service@1.1.37", "https://npm.pkg.github.com/download/@sudobility/auth_service/1.1.37/ad2e646ecb297a91e519058822be7901f8a247a9", { "peerDependencies": { "@sudobility/types": "^1.11.3", "firebase-admin": "^13.0.0" } }, "sha512-uJATc+vh9WPhpA/+qr/qTmKTbPivEvKn5mLtfJzziqmCtlTpe7pjsWqIxOhZvcRaF9J+aQCCbm3B5QypE+gmog=="],
 
-    "@sudobility/entity_service": ["@sudobility/entity_service@1.0.56", "https://npm.pkg.github.com/download/@sudobility/entity_service/1.0.56/fc31bd0f5bd05f6d055f5358c0bc112b43ba34dd", { "peerDependencies": { "@sudobility/types": "^1.11.2", "drizzle-orm": "^0.45.0", "hono": "^4.0.0" } }, "sha512-VX5ppoBP2HTkO1NYqpf1oLb8JFrkoN84cDVqOp3gPu9mGxY2m/twcvf/Dzg84aBm+2UuN2ZPK6bFjrQmND7N7A=="],
+    "@sudobility/entity_service": ["@sudobility/entity_service@1.0.57", "https://npm.pkg.github.com/download/@sudobility/entity_service/1.0.57/162213b7bf21fdbb2c4a2bf29cb052534351ef1c", { "peerDependencies": { "@sudobility/types": "^1.11.3", "drizzle-orm": "^0.45.0", "hono": "^4.0.0" } }, "sha512-Adq/2oeXUCuYZ16ww3zCUjfSBe0gDxIe7Y885j+eFhJqngeKrp2z4L90VvRLX9aarI2gJD/NAlm/pgXxqv1ZvQ=="],
 
-    "@sudobility/ratelimit_service": ["@sudobility/ratelimit_service@1.0.54", "https://npm.pkg.github.com/download/@sudobility/ratelimit_service/1.0.54/35d17a3e5050a630ac896fe0979c273ab36bf276", { "peerDependencies": { "@sudobility/types": "^1.11.2", "drizzle-orm": "^0.45.0", "hono": "^4.0.0", "postgres": "^3.4.0" } }, "sha512-gujOGBgiyz6shtoj8XOfbaIabqvTNBMlU+5mvqU1qa9AS1QKLAzNmTgL6xTOytN6Ep0fwn7U1SYLUi/eO26Naw=="],
+    "@sudobility/ratelimit_service": ["@sudobility/ratelimit_service@1.0.55", "https://npm.pkg.github.com/download/@sudobility/ratelimit_service/1.0.55/1e8a164bab72d4c92658a919eaeb6a16b2fbfd58", { "peerDependencies": { "@sudobility/types": "^1.11.3", "drizzle-orm": "^0.45.0", "hono": "^4.0.0", "postgres": "^3.4.0" } }, "sha512-eYc5KqJGtz3uhXratC7in/T1Oa8UFVP1VqEx2kI3fSsud7FnqAQ09c0CnibE2oq2CYWXQ+fUfwZOVTjEx31yHA=="],
 
     "@sudobility/shaperouter_types": ["@sudobility/shaperouter_types@0.0.32", "https://npm.pkg.github.com/download/@sudobility/shaperouter_types/0.0.32/da5b032e6b91b8f2d3bc12f22f7a59006d1eccbb", { "peerDependencies": { "@sudobility/shapeshyft_engine": "^1.0.24", "@sudobility/types": "^1.11.3" } }, "sha512-opDErC2xuylJNWLPUtL0r03d0qCtSNxS8qoJCMnBTC1us3S/B2LI4t0hG4e53CbN8fPzA5bAm7YJOnYQNFCeQw=="],
 
     "@sudobility/shapeshyft_engine": ["@sudobility/shapeshyft_engine@1.0.24", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_engine/1.0.24/edb4d9bdf06de1f926a09706aac00edbdd6bfa45", { "dependencies": { "@sudobility/types": "^1.11.3" }, "peerDependencies": { "@anthropic-ai/sdk": "^0.39.0", "@google/generative-ai": "^0.21.0", "groq-sdk": "^0.37.0", "openai": "^4.77.0", "sharp": "^0.35.4" } }, "sha512-XYmq62TTSlROtU6Gi/JTo3ktcLRSEWfCoTKP/+vko2w/yvr7Aio4HKYDoSjEHu7/tpw9++JK0UbaxBdkBz41Zw=="],
 
-    "@sudobility/shapeshyft_service": ["@sudobility/shapeshyft_service@1.0.32", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_service/1.0.32/f7da9fb5df52be77d3e2a309b102ffcbe0c577f4", { "dependencies": { "@hono/zod-validator": "~0.7.6", "@sudobility/shapeshyft_engine": "^1.0.24", "resend": "~6.28.0", "zod": "~3.25.76" }, "peerDependencies": { "@sudobility/auth_service": "^1.1.36", "@sudobility/entity_service": "^1.0.56", "@sudobility/ratelimit_service": "^1.0.54", "@sudobility/subscription_service": "^1.0.38", "@sudobility/types": "^1.11.3", "drizzle-orm": "^0.45.0", "firebase-admin": "^13.6.0", "hono": "^4.10.7", "postgres": "^3.4.7" } }, "sha512-4fTDBWPY08uSB86/71GpodBpmNNJTFWVxXS8QrvBw2lWYfLB290EoUJqSL+DmlHUyvROCcL47isyXIozJ3SMHA=="],
+    "@sudobility/shapeshyft_service": ["@sudobility/shapeshyft_service@1.0.33", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_service/1.0.33/d7017f80de0ee6ac0f73dc0fd7047c027eaeb4e9", { "dependencies": { "@hono/zod-validator": "~0.7.6", "@sudobility/shapeshyft_engine": "^1.0.24", "resend": "~6.28.0", "zod": "~3.25.76" }, "peerDependencies": { "@sudobility/auth_service": "^1.1.37", "@sudobility/entity_service": "^1.0.57", "@sudobility/ratelimit_service": "^1.0.55", "@sudobility/subscription_service": "^1.0.39", "@sudobility/types": "^1.11.3", "drizzle-orm": "^0.45.0", "firebase-admin": "^13.6.0", "hono": "^4.10.7", "postgres": "^3.4.7" } }, "sha512-rmr03pF1WRedmAa+yW9sfGMTA0e1OZ+PKCRtpyPJf9d/LqoEzpaArK7msLmguQcuHLSfJKDho4DdAEC+d7VFOQ=="],
 
-    "@sudobility/subscription_service": ["@sudobility/subscription_service@1.0.38", "https://npm.pkg.github.com/download/@sudobility/subscription_service/1.0.38/ce2b9b1f0d79d658cc2f748c51777e5f62d400cc", {}, "sha512-/+H2flK3hGG2ZDKw2niO7maVmTJqieMul66mgRaBi3N7JFl0Glr4ncgrEDIGLyTHex8DEFF//Y6ZTHIPzntgrQ=="],
+    "@sudobility/subscription_service": ["@sudobility/subscription_service@1.0.39", "https://npm.pkg.github.com/download/@sudobility/subscription_service/1.0.39/acc7ec51c8ae2fd6b3c2fe084f8c6834480ecc8e", {}, "sha512-I20BDRdeC8CF7BLAIebNnN9H7b20U8wUu02n7IyhVQ0g8IygbLPd8I05NCEMvDRaQLi9C984fbh02qoFtUCxBw=="],
 
     "@sudobility/test-db-guard": ["@sudobility/test-db-guard@1.0.3", "https://npm.pkg.github.com/download/@sudobility/test-db-guard/1.0.3/1b60364ccb30369e4ddc9a005ffdf03ea2644a65", {}, "sha512-VLYACu7PMDG4hqO9g5y/E0NOgDNS5HnG+UU/jr5Po0S5zrZv80i51rxwC2sOVX8gbyR04s632OoMULFiju4aZw=="],
 
