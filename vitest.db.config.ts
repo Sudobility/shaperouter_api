@@ -20,6 +20,7 @@ export default defineConfig({
         inline: [
           "@sudobility/auth_service",
           "@sudobility/entity_service",
+          "@sudobility/mcp_service",
           "@sudobility/ratelimit_service",
           "@sudobility/shapeshyft_service",
           "@sudobility/subscription_service",

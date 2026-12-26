@@ -60,6 +60,11 @@ README*
 CHANGELOG*
 plans/
 
+# ...except the skills the MCP server zips into GET /mcp/plugin.zip. They are
+# markdown, and the image must contain them.
+!skills/
+!skills/**
+
 # Test files
 tests/
 test/
